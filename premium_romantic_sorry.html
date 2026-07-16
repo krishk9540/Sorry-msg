@@ -1,0 +1,45 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forever Sorry ❤️</title>
+<style>
+body{margin:0;background:linear-gradient(#090016,#2b0a3d,#6d1b5f);font-family:Segoe UI,sans-serif;color:#fff;overflow:hidden}
+#stars,#petals{position:fixed;inset:0;pointer-events:none}
+.star,.petal{position:absolute;opacity:.8}
+.star{width:2px;height:2px;background:#fff;animation:tw 2s infinite alternate}
+@keyframes tw{to{opacity:.2;transform:scale(2)}}
+.petal{font-size:20px;bottom:-30px;animation:rise 12s linear infinite}
+@keyframes rise{to{transform:translateY(-120vh) rotate(360deg);opacity:0}}
+.card{max-width:820px;margin:5vh auto;background:rgba(255,255,255,.1);backdrop-filter:blur(12px);padding:28px;border-radius:24px;box-shadow:0 0 30px #0005}
+h1{text-align:center}.cursor{border-right:2px solid #fff;animation:blink .8s infinite}@keyframes blink{50%{border-color:transparent}}
+#text{white-space:pre-wrap;line-height:1.7}
+.timer{text-align:center;font-size:1.2rem;margin:18px 0;color:#ffd8e8}
+button{display:block;margin:20px auto;padding:12px 24px;border:none;border-radius:30px;background:#ff4f8b;color:#fff;font-size:17px}
+#final{display:none;text-align:center;font-size:1.3rem;color:#ffe9f2}
+</style></head><body><div id="stars"></div><div id="petals"></div>
+<div class="card"><h1>To My Pasandida Aurat ❤️</h1>
+<div class="timer">⏳ Every second without you feels longer...<br><span id="tm"></span></div>
+<div id="text" class="cursor"></div>
+<button onclick="forgive()">💖 Will You Forgive Me?</button>
+<div id="final">🌹 Thank you for reading my heart. Whatever your decision, I will always respect you and cherish every memory. ❤️</div>
+</div>
+<script>
+for(let i=0;i<120;i++){let s=document.createElement('div');s.className='star';s.style.left=Math.random()*100+'vw';s.style.top=Math.random()*100+'vh';s.style.animationDelay=Math.random()*2+'s';stars.appendChild(s);}
+for(let i=0;i<40;i++){let p=document.createElement('div');p.className='petal';p.textContent=Math.random()>.5?'🌹':'❤️';p.style.left=Math.random()*100+'vw';p.style.animationDelay=Math.random()*12+'s';petals.appendChild(p);}
+const start=new Date();
+setInterval(()=>{let d=Math.floor((Date.now()-start)/1000);let h=Math.floor(d/3600),m=Math.floor((d%3600)/60),s=d%60;tm.textContent=`${h}h ${m}m ${s}s`;},1000);
+const msg=`My Dearest,
+
+If I could take away every moment of sadness I caused, I would do it without hesitation.
+
+You are kind, mature, beautiful, and truly one of the most special people I have ever known.
+
+I know an apology cannot change the past, but I hope it can show you how deeply I regret hurting you.
+
+Every second without you feels longer because your presence made ordinary moments feel extraordinary.
+
+If life gives me another chance, I promise to value your trust and let my actions speak louder than my words.
+
+With all my heart,
+❤️ I'm Sorry ❤️`;
+let i=0;const el=text;(function t(){if(i<msg.length){el.textContent+=msg[i++];setTimeout(t,28)}else el.classList.remove('cursor');})();
+function forgive(){final.style.display='block';}
+</script></body></html>
